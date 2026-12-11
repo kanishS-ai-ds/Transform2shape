@@ -1,0 +1,70 @@
+{
+  "job_id": "job_mxim9b9s_95k9",
+  "input_mode": "photo",
+  "shape_profile": "lathe",
+  "engine_used": "Detection-Guided 360\u00b0 Lathe (Bowl / Vessel)",
+  "view_count": 1,
+  "view_urls": {
+    "front": "/outputs/job_mxim9b9s_95k9_preprocessed.png"
+  },
+  "reference_axis": "z",
+  "reference_dimension_mm": 85.0,
+  "target_height_mm": 85.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "print_ready": true,
+  "dimensions_mm": {
+    "x": 169.58,
+    "y": 169.58,
+    "z": 85.0
+  },
+  "volume_cm3": 203.5,
+  "surface_area_cm2": 803.02,
+  "overhang_percentage": 9.74,
+  "pla_weight_grams": 50.47,
+  "estimated_print_time_mins": 312,
+  "estimated_cost_inr": 90.85,
+  "vertex_count": 6162,
+  "face_count": 12320,
+  "clean_image_url": "/outputs/job_mxim9b9s_95k9_clean.png",
+  "preprocessed_image_url": "/outputs/job_mxim9b9s_95k9_preprocessed.png",
+  "last_preprocessed_url": "/outputs/last_preprocessed.png",
+  "detected_image_url": "/outputs/job_mxim9b9s_95k9_detected.png",
+  "depth_image_url": "/outputs/job_mxim9b9s_95k9_depth.png",
+  "detection": {
+    "label": "Bowl / Vessel",
+    "category": "Bowl / Vessel",
+    "confidence": 0.88,
+    "source": "Vision Geometry Classifier",
+    "candidates": [],
+    "bounding_box": [
+      51,
+      116,
+      460,
+      395
+    ],
+    "centroid": [
+      254,
+      243
+    ],
+    "aspect_ratio": 1.464,
+    "symmetry_score": 0.92,
+    "fill_ratio": 0.722,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 196,
+    "front_rim_y": 258,
+    "palette": [
+      "#917B5D",
+      "#B7A385",
+      "#D9CAB3",
+      "#48341E"
+    ],
+    "recommended_profile": "lathe",
+    "suggested_height_mm": 85.0
+  },
+  "glb_url": "/outputs/job_mxim9b9s_95k9.glb",
+  "stl_url": "/outputs/job_mxim9b9s_95k9.stl",
+  "obj_url": "/outputs/job_mxim9b9s_95k9.obj",
+  "created_at": "2026-12-11T06:40:15.525881+00:00"
+}

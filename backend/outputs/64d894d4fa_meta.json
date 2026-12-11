@@ -1,0 +1,59 @@
+{
+  "job_id": "64d894d4fa",
+  "input_mode": "photo",
+  "shape_profile": "organic",
+  "engine_used": "Detection-Guided Poisson 3D (Toy / Figurine)",
+  "target_height_mm": 135.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 127.9,
+    "y": 111.24,
+    "z": 135.0
+  },
+  "volume_cm3": 323.1,
+  "surface_area_cm2": 426.81,
+  "overhang_percentage": 12.39,
+  "pla_weight_grams": 80.13,
+  "estimated_print_time_mins": 359,
+  "estimated_cost_inr": 144.23,
+  "vertex_count": 10678,
+  "face_count": 21352,
+  "clean_image_url": "/outputs/64d894d4fa_clean.png",
+  "detected_image_url": "/outputs/64d894d4fa_detected.png",
+  "depth_image_url": "/outputs/64d894d4fa_depth.png",
+  "detection": {
+    "label": "Toy / Figurine",
+    "confidence": 0.83,
+    "source": "Vision Geometry Classifier",
+    "bounding_box": [
+      51,
+      40,
+      459,
+      471
+    ],
+    "centroid": [
+      264,
+      250
+    ],
+    "aspect_ratio": 0.947,
+    "symmetry_score": 0.593,
+    "fill_ratio": 0.235,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 116,
+    "front_rim_y": 141,
+    "palette": [
+      "#627F7B",
+      "#F1F1EF",
+      "#9DA59D",
+      "#1C2D23"
+    ],
+    "recommended_profile": "organic",
+    "suggested_height_mm": 135.0
+  },
+  "glb_url": "/outputs/64d894d4fa.glb",
+  "stl_url": "/outputs/64d894d4fa.stl",
+  "obj_url": "/outputs/64d894d4fa.obj",
+  "created_at": "2026-12-10T01:08:10.580619+00:00"
+}

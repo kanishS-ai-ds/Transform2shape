@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: #F7F5F0;
+  color: #1E1D1B;
+}
+
+input[type="range"] {
+  accent-color: #C85A32;
+}

@@ -1,0 +1,74 @@
+{
+  "job_id": "99a43c9e21",
+  "input_mode": "photo",
+  "shape_profile": "organic",
+  "engine_used": "Detection-Guided Poisson 3D (Clog)",
+  "target_height_mm": 115.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 112.84,
+    "y": 85.85,
+    "z": 115.0
+  },
+  "volume_cm3": 472.04,
+  "surface_area_cm2": 380.02,
+  "overhang_percentage": 2.02,
+  "pla_weight_grams": 117.07,
+  "estimated_print_time_mins": 486,
+  "estimated_cost_inr": 210.73,
+  "vertex_count": 62300,
+  "face_count": 124596,
+  "clean_image_url": "/outputs/99a43c9e21_clean.png",
+  "detected_image_url": "/outputs/99a43c9e21_detected.png",
+  "depth_image_url": "/outputs/99a43c9e21_depth.png",
+  "detection": {
+    "label": "Clog",
+    "category": "Sneaker / Footwear",
+    "confidence": 0.961,
+    "source": "YOLOS-Tiny + MobileNetV2",
+    "candidates": [
+      {
+        "label": "Clog",
+        "confidence": 0.269
+      },
+      {
+        "label": "Magnetic Compass",
+        "confidence": 0.141
+      },
+      {
+        "label": "Letter Opener",
+        "confidence": 0.07
+      }
+    ],
+    "bounding_box": [
+      39,
+      35,
+      471,
+      478
+    ],
+    "centroid": [
+      239,
+      236
+    ],
+    "aspect_ratio": 0.984,
+    "symmetry_score": 0.609,
+    "fill_ratio": 0.687,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 135,
+    "front_rim_y": 173,
+    "palette": [
+      "#E9C882",
+      "#BA8F47",
+      "#FEFDFC",
+      "#EDE2CD"
+    ],
+    "recommended_profile": "organic",
+    "suggested_height_mm": 115.0
+  },
+  "glb_url": "/outputs/99a43c9e21.glb",
+  "stl_url": "/outputs/99a43c9e21.stl",
+  "obj_url": "/outputs/99a43c9e21.obj",
+  "created_at": "2026-12-10T09:10:17.075223+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "job_id": "job_mxi6kp3u_jcmz",
+  "input_mode": "photo",
+  "shape_profile": "organic",
+  "engine_used": "Detection-Guided Multi-View Hull (Cat)",
+  "view_count": 2,
+  "view_urls": {
+    "front": "/outputs/job_mxi6kp3u_jcmz_clean.png",
+    "back": "/outputs/job_mxi6kp3u_jcmz_back_clean.png"
+  },
+  "reference_axis": "z",
+  "reference_dimension_mm": 135.0,
+  "target_height_mm": 135.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "print_ready": true,
+  "dimensions_mm": {
+    "x": 129.29,
+    "y": 70.33,
+    "z": 135.0
+  },
+  "volume_cm3": 258.43,
+  "surface_area_cm2": 317.23,
+  "overhang_percentage": 8.32,
+  "pla_weight_grams": 64.09,
+  "estimated_print_time_mins": 283,
+  "estimated_cost_inr": 115.36,
+  "vertex_count": 34924,
+  "face_count": 69844,
+  "clean_image_url": "/outputs/job_mxi6kp3u_jcmz_clean.png",
+  "detected_image_url": "/outputs/job_mxi6kp3u_jcmz_detected.png",
+  "depth_image_url": "/outputs/job_mxi6kp3u_jcmz_depth.png",
+  "detection": {
+    "label": "Cat",
+    "category": "Toy / Figurine",
+    "confidence": 0.998,
+    "source": "YOLOS-Tiny Detector",
+    "candidates": [
+      {
+        "label": "Tabby",
+        "confidence": 0.253
+      },
+      {
+        "label": "Tiger Cat",
+        "confidence": 0.247
+      },
+      {
+        "label": "Egyptian Cat",
+        "confidence": 0.143
+      }
+    ],
+    "bounding_box": [
+      48,
+      36,
+      466,
+      472
+    ],
+    "centroid": [
+      342,
+      297
+    ],
+    "aspect_ratio": 0.959,
+    "symmetry_score": 0.349,
+    "fill_ratio": 0.395,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 260,
+    "front_rim_y": 313,
+    "palette": [
+      "#D0A077",
+      "#E4C7B3",
+      "#AC7642",
+      "#674725"
+    ],
+    "recommended_profile": "organic",
+    "suggested_height_mm": 135.0
+  },
+  "glb_url": "/outputs/job_mxi6kp3u_jcmz.glb",
+  "stl_url": "/outputs/job_mxi6kp3u_jcmz.stl",
+  "obj_url": "/outputs/job_mxi6kp3u_jcmz.obj",
+  "created_at": "2026-12-10T23:22:02.761482+00:00"
+}

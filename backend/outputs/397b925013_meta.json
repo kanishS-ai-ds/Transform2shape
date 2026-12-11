@@ -1,0 +1,26 @@
+{
+  "job_id": "397b925013",
+  "input_mode": "photo",
+  "engine_used": "Built-in Silhouette & Depth Engine",
+  "target_height_mm": 110.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 60.41,
+    "y": 79.08,
+    "z": 110.0
+  },
+  "volume_cm3": 177.7,
+  "surface_area_cm2": 187.44,
+  "overhang_percentage": 6.3,
+  "pla_weight_grams": 44.07,
+  "estimated_print_time_mins": 190,
+  "estimated_cost_inr": 79.33,
+  "vertex_count": 8146,
+  "face_count": 16284,
+  "clean_image_url": "/outputs/397b925013_clean.png",
+  "glb_url": "/outputs/397b925013.glb",
+  "stl_url": "/outputs/397b925013.stl",
+  "obj_url": "/outputs/397b925013.obj",
+  "created_at": "2026-12-10T00:17:20.372825+00:00"
+}

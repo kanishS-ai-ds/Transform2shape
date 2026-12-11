@@ -1,0 +1,59 @@
+{
+  "job_id": "5a8e181fd6",
+  "input_mode": "photo",
+  "shape_profile": "lathe",
+  "engine_used": "Detection-Guided 360\u00b0 Lathe (Bowl / Vessel)",
+  "target_height_mm": 85.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 175.04,
+    "y": 175.04,
+    "z": 85.0
+  },
+  "volume_cm3": 227.85,
+  "surface_area_cm2": 851.61,
+  "overhang_percentage": 19.48,
+  "pla_weight_grams": 56.51,
+  "estimated_print_time_mins": 341,
+  "estimated_cost_inr": 101.72,
+  "vertex_count": 5546,
+  "face_count": 11088,
+  "clean_image_url": "/outputs/5a8e181fd6_clean.png",
+  "detected_image_url": "/outputs/5a8e181fd6_detected.png",
+  "depth_image_url": "/outputs/5a8e181fd6_depth.png",
+  "detection": {
+    "label": "Bowl / Vessel",
+    "confidence": 0.91,
+    "source": "Vision Geometry Classifier",
+    "bounding_box": [
+      40,
+      110,
+      471,
+      401
+    ],
+    "centroid": [
+      253,
+      242
+    ],
+    "aspect_ratio": 1.479,
+    "symmetry_score": 0.978,
+    "fill_ratio": 0.752,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 197,
+    "front_rim_y": 258,
+    "palette": [
+      "#9C8261",
+      "#CAB291",
+      "#EADDC7",
+      "#533A21"
+    ],
+    "recommended_profile": "lathe",
+    "suggested_height_mm": 85.0
+  },
+  "glb_url": "/outputs/5a8e181fd6.glb",
+  "stl_url": "/outputs/5a8e181fd6.stl",
+  "obj_url": "/outputs/5a8e181fd6.obj",
+  "created_at": "2026-12-10T01:07:17.906167+00:00"
+}

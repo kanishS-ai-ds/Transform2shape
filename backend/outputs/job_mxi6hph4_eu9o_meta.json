@@ -1,0 +1,81 @@
+{
+  "job_id": "job_mxi6hph4_eu9o",
+  "input_mode": "photo",
+  "shape_profile": "organic",
+  "engine_used": "Detection-Guided Poisson 3D (Cat)",
+  "view_count": 1,
+  "view_urls": {
+    "front": "/outputs/job_mxi6hph4_eu9o_clean.png"
+  },
+  "reference_axis": "z",
+  "reference_dimension_mm": 135.0,
+  "target_height_mm": 135.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "print_ready": true,
+  "dimensions_mm": {
+    "x": 129.29,
+    "y": 70.35,
+    "z": 135.0
+  },
+  "volume_cm3": 255.07,
+  "surface_area_cm2": 288.11,
+  "overhang_percentage": 8.64,
+  "pla_weight_grams": 63.26,
+  "estimated_print_time_mins": 276,
+  "estimated_cost_inr": 113.87,
+  "vertex_count": 34924,
+  "face_count": 69844,
+  "clean_image_url": "/outputs/job_mxi6hph4_eu9o_clean.png",
+  "detected_image_url": "/outputs/job_mxi6hph4_eu9o_detected.png",
+  "depth_image_url": "/outputs/job_mxi6hph4_eu9o_depth.png",
+  "detection": {
+    "label": "Cat",
+    "category": "Toy / Figurine",
+    "confidence": 0.998,
+    "source": "YOLOS-Tiny Detector",
+    "candidates": [
+      {
+        "label": "Tabby",
+        "confidence": 0.253
+      },
+      {
+        "label": "Tiger Cat",
+        "confidence": 0.247
+      },
+      {
+        "label": "Egyptian Cat",
+        "confidence": 0.143
+      }
+    ],
+    "bounding_box": [
+      48,
+      36,
+      466,
+      472
+    ],
+    "centroid": [
+      342,
+      297
+    ],
+    "aspect_ratio": 0.959,
+    "symmetry_score": 0.349,
+    "fill_ratio": 0.395,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 260,
+    "front_rim_y": 313,
+    "palette": [
+      "#D0A077",
+      "#E4C7B3",
+      "#AC7642",
+      "#674725"
+    ],
+    "recommended_profile": "organic",
+    "suggested_height_mm": 135.0
+  },
+  "glb_url": "/outputs/job_mxi6hph4_eu9o.glb",
+  "stl_url": "/outputs/job_mxi6hph4_eu9o.stl",
+  "obj_url": "/outputs/job_mxi6hph4_eu9o.obj",
+  "created_at": "2026-12-10T23:19:14.601840+00:00"
+}

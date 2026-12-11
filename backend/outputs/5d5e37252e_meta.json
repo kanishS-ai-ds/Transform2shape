@@ -1,0 +1,55 @@
+{
+  "job_id": "5d5e37252e",
+  "input_mode": "photo",
+  "shape_profile": "lathe",
+  "engine_used": "360\u00b0 Hollow Lathe Engine",
+  "target_height_mm": 85.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 122.76,
+    "y": 122.76,
+    "z": 85.0
+  },
+  "volume_cm3": 142.49,
+  "surface_area_cm2": 661.5,
+  "overhang_percentage": 21.69,
+  "pla_weight_grams": 35.34,
+  "estimated_print_time_mins": 234,
+  "estimated_cost_inr": 63.61,
+  "vertex_count": 5314,
+  "face_count": 10624,
+  "clean_image_url": "/outputs/5d5e37252e_clean.png",
+  "detected_image_url": "/outputs/5d5e37252e_detected.png",
+  "detection": {
+    "label": "Bowl / Vessel",
+    "confidence": 0.88,
+    "source": "Vision Geometry Classifier",
+    "bounding_box": [
+      40,
+      109,
+      471,
+      401
+    ],
+    "centroid": [
+      255,
+      242
+    ],
+    "aspect_ratio": 1.474,
+    "symmetry_score": 0.985,
+    "fill_ratio": 0.748,
+    "interior_holes": 0,
+    "palette": [
+      "#A79173",
+      "#CABAA0",
+      "#735E45",
+      "#E6DAC6"
+    ],
+    "recommended_profile": "lathe",
+    "suggested_height_mm": 85.0
+  },
+  "glb_url": "/outputs/5d5e37252e.glb",
+  "stl_url": "/outputs/5d5e37252e.stl",
+  "obj_url": "/outputs/5d5e37252e.obj",
+  "created_at": "2026-12-10T00:58:15.358128+00:00"
+}

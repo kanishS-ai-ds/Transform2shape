@@ -1,0 +1,84 @@
+{
+  "job_id": "job_mxi6vove_nnih",
+  "input_mode": "photo",
+  "shape_profile": "organic",
+  "engine_used": "Detection-Guided Multi-View Hull (Teddy Bear)",
+  "view_count": 4,
+  "view_urls": {
+    "front": "/outputs/job_mxi6vove_nnih_clean.png",
+    "side": "/outputs/job_mxi6vove_nnih_side_clean.png",
+    "back": "/outputs/job_mxi6vove_nnih_back_clean.png",
+    "top": "/outputs/job_mxi6vove_nnih_top_clean.png"
+  },
+  "reference_axis": "z",
+  "reference_dimension_mm": 135.0,
+  "target_height_mm": 135.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "print_ready": true,
+  "dimensions_mm": {
+    "x": 87.38,
+    "y": 70.34,
+    "z": 135.0
+  },
+  "volume_cm3": 339.24,
+  "surface_area_cm2": 323.55,
+  "overhang_percentage": 7.52,
+  "pla_weight_grams": 84.13,
+  "estimated_print_time_mins": 357,
+  "estimated_cost_inr": 151.43,
+  "vertex_count": 48656,
+  "face_count": 97308,
+  "clean_image_url": "/outputs/job_mxi6vove_nnih_clean.png",
+  "detected_image_url": "/outputs/job_mxi6vove_nnih_detected.png",
+  "depth_image_url": "/outputs/job_mxi6vove_nnih_depth.png",
+  "detection": {
+    "label": "Teddy Bear",
+    "category": "Toy / Figurine",
+    "confidence": 0.867,
+    "source": "YOLOS-Tiny Detector",
+    "candidates": [
+      {
+        "label": "Piggy Bank",
+        "confidence": 0.205
+      },
+      {
+        "label": "Soap Dispenser",
+        "confidence": 0.046
+      },
+      {
+        "label": "Pedestal",
+        "confidence": 0.039
+      }
+    ],
+    "bounding_box": [
+      107,
+      38,
+      406,
+      472
+    ],
+    "centroid": [
+      263,
+      255
+    ],
+    "aspect_ratio": 0.685,
+    "symmetry_score": 0.878,
+    "fill_ratio": 0.772,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 78,
+    "front_rim_y": 207,
+    "palette": [
+      "#CDCBCD",
+      "#A7A5A7",
+      "#797679",
+      "#3A393A"
+    ],
+    "recommended_profile": "organic",
+    "suggested_height_mm": 135.0
+  },
+  "glb_url": "/outputs/job_mxi6vove_nnih.glb",
+  "stl_url": "/outputs/job_mxi6vove_nnih.stl",
+  "obj_url": "/outputs/job_mxi6vove_nnih.obj",
+  "created_at": "2026-12-10T23:30:59.754218+00:00"
+}

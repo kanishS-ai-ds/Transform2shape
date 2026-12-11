@@ -1,0 +1,74 @@
+{
+  "job_id": "e08cabcb76",
+  "input_mode": "photo",
+  "shape_profile": "cad",
+  "engine_used": "Detection-Guided CAD Bevel Engine",
+  "target_height_mm": 35.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 34.51,
+    "y": 11.95,
+    "z": 35.0
+  },
+  "volume_cm3": 6.57,
+  "surface_area_cm2": 32.32,
+  "overhang_percentage": 5.83,
+  "pla_weight_grams": 1.63,
+  "estimated_print_time_mins": 11,
+  "estimated_cost_inr": 2.93,
+  "vertex_count": 46962,
+  "face_count": 93924,
+  "clean_image_url": "/outputs/e08cabcb76_clean.png",
+  "detected_image_url": "/outputs/e08cabcb76_detected.png",
+  "depth_image_url": "/outputs/e08cabcb76_depth.png",
+  "detection": {
+    "label": "Mechanical Gear / Ring",
+    "category": "Mechanical Gear / Ring",
+    "confidence": 0.9,
+    "source": "Vision Geometry Classifier",
+    "candidates": [
+      {
+        "label": "Clog",
+        "confidence": 0.146
+      },
+      {
+        "label": "Magnetic Compass",
+        "confidence": 0.143
+      },
+      {
+        "label": "Hair Slide",
+        "confidence": 0.097
+      }
+    ],
+    "bounding_box": [
+      39,
+      35,
+      472,
+      482
+    ],
+    "centroid": [
+      232,
+      227
+    ],
+    "aspect_ratio": 0.986,
+    "symmetry_score": 0.477,
+    "fill_ratio": 0.515,
+    "interior_holes": 1,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 120,
+    "front_rim_y": 177,
+    "palette": [
+      "#FBDA76",
+      "#D7AD64",
+      "#ECDFC6",
+      "#B5771E"
+    ],
+    "recommended_profile": "cad",
+    "suggested_height_mm": 90.0
+  },
+  "glb_url": "/outputs/e08cabcb76.glb",
+  "stl_url": "/outputs/e08cabcb76.stl",
+  "obj_url": "/outputs/e08cabcb76.obj",
+  "created_at": "2026-12-10T13:02:46.087401+00:00"
+}

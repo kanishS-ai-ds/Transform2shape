@@ -1,0 +1,74 @@
+{
+  "job_id": "0c7a763a88",
+  "input_mode": "photo",
+  "shape_profile": "tubular",
+  "engine_used": "Detection-Guided PCA 360\u00b0 Cylinder (Ballpoint)",
+  "target_height_mm": 145.0,
+  "filament_rate_inr": 1.8,
+  "is_watertight": true,
+  "dimensions_mm": {
+    "x": 12.82,
+    "y": 12.82,
+    "z": 145.0
+  },
+  "volume_cm3": 12.65,
+  "surface_area_cm2": 48.27,
+  "overhang_percentage": 0.37,
+  "pla_weight_grams": 3.14,
+  "estimated_print_time_mins": 19,
+  "estimated_cost_inr": 5.65,
+  "vertex_count": 10098,
+  "face_count": 20184,
+  "clean_image_url": "/outputs/0c7a763a88_clean.png",
+  "detected_image_url": "/outputs/0c7a763a88_detected.png",
+  "depth_image_url": "/outputs/0c7a763a88_depth.png",
+  "detection": {
+    "label": "Ballpoint",
+    "category": "Tubular / Elongated Object",
+    "confidence": 0.811,
+    "source": "YOLOS-Tiny + MobileNetV2",
+    "candidates": [
+      {
+        "label": "Ballpoint",
+        "confidence": 0.772
+      },
+      {
+        "label": "Fountain Pen",
+        "confidence": 0.038
+      },
+      {
+        "label": "Screwdriver",
+        "confidence": 0.011
+      }
+    ],
+    "bounding_box": [
+      47,
+      37,
+      463,
+      471
+    ],
+    "centroid": [
+      265,
+      246
+    ],
+    "aspect_ratio": 0.965,
+    "symmetry_score": 0.719,
+    "fill_ratio": 0.152,
+    "interior_holes": 0,
+    "has_open_top_ellipse": true,
+    "rim_equator_y": 98,
+    "front_rim_y": 135,
+    "palette": [
+      "#617F7B",
+      "#829B96",
+      "#304740",
+      "#EEE8D5"
+    ],
+    "recommended_profile": "tubular",
+    "suggested_height_mm": 145.0
+  },
+  "glb_url": "/outputs/0c7a763a88.glb",
+  "stl_url": "/outputs/0c7a763a88.stl",
+  "obj_url": "/outputs/0c7a763a88.obj",
+  "created_at": "2026-12-10T07:32:27.041394+00:00"
+}
